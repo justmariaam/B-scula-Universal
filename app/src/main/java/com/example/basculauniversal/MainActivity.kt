@@ -77,7 +77,7 @@ fun PantallaInicio(navController: NavController) {
                 .padding(horizontal = 30.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            // Logo y título
+
             Card(
                 modifier = Modifier.size(140.dp),
                 shape = RoundedCornerShape(20.dp),
@@ -107,7 +107,7 @@ fun PantallaInicio(navController: NavController) {
 
             Spacer(modifier = Modifier.height(40.dp))
 
-            // Campo de peso
+
             Card(
                 modifier = Modifier.fillMaxWidth(),
                 shape = RoundedCornerShape(12.dp),
@@ -154,7 +154,6 @@ fun PantallaInicio(navController: NavController) {
 
             Spacer(modifier = Modifier.height(30.dp))
 
-            // Selector de planeta
             Card(
                 modifier = Modifier.fillMaxWidth(),
                 shape = RoundedCornerShape(12.dp),
@@ -321,7 +320,6 @@ fun PantallaResultado(
 
             Spacer(modifier = Modifier.height(40.dp))
 
-            // Botón Inicio
             Button(
                 modifier = Modifier
                     .fillMaxWidth()
